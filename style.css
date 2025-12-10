@@ -1,0 +1,55 @@
+body{
+  padding: 0px;
+  margin: 0px;
+  background-image: linear-gradient(to top left, gray, white);
+  background-attachment: fixed;
+}
+#pai {
+  display:flex;
+  justify-content: space-around;
+ background-color: black;
+ color: white;
+  padding: 2rem;
+ overflow: hidden;
+ text-decoration: none;
+  flex-direction:wrap;
+  border-bottom: green solid 0.1rem;
+}
+.link{ 
+  text-decoration: none;
+  color: white;
+}
+.filho1:before { 
+  content: "HOME";
+  padding: 0px;
+  margin: 0px;
+  transition: all 0.5s ease;
+}
+.filho2:before { 
+  content: "PRODUTOS";
+  padding: 0px;
+  margin: 0px;
+  transition: all 0.5s ease;
+}
+.filho3:before { 
+  content: "DESCONTO";
+  padding: 0px;
+  margin: 0px;
+  transition: all 0.5s ease;
+}
+.filho4:before { 
+  content: "SUPORTE";
+  padding: 0px;
+  margin: 0px;
+  transition: all 0.5s ease;
+}
+.filho1:hover:before, .filho2:hover:before,
+.filho3:hover:before,
+.filho4:hover:before {
+  background-color:white;
+  padding: 1rem;
+  transition: all 0.5s ease;
+  border-radius: 0.2rem;
+  cursor: pointer;
+  color: green;
+}
